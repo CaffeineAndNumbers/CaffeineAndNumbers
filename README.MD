@@ -67,7 +67,7 @@ I am currently expanding my expertise in:
 
 ## Selected Professional Projects
 
-### MILES — Financial Reconciliation & Analysis
+### [MILES — Financial Reconciliation & Analysis](https://github.com/CaffeineAndNumbers/financial-automation-case-studies/blob/main/MILES.md)
 
 Developed a financial analysis application designed to automate
 complex accounting reconciliations, identify variances, analyze
@@ -80,7 +80,7 @@ asset movements, and improve financial reporting traceability.
 - Financial reporting and analytical exports
 - Documented validation and release management
 
-### TRACE — Capital Interest Analysis
+### [TRACE — Capital Interest Analysis](https://github.com/CaffeineAndNumbers/financial-automation-case-studies/blob/main/TRACE.md)
 
 Developed a financial automation application supporting capital
 interest calculations, accounting adjustments, reconciliation,
