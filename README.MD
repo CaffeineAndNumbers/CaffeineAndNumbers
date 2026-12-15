@@ -65,11 +65,42 @@ I am currently expanding my expertise in:
 - Data integrity throughout the process.
 - Continuous improvement without sacrificing reliability.
 
-## Portfolio
+## Selected Professional Projects
 
-This profile is a growing collection of independent development projects, financial tools, and analytical resources built using publicly available information.
+### MILES — Financial Reconciliation & Analysis
 
-Employer-related applications, internal business information, and confidential financial data are not published here.
+Developed a financial analysis application designed to automate
+complex accounting reconciliations, identify variances, analyze
+asset movements, and improve financial reporting traceability.
+
+- Multi-ledger financial reconciliation
+- Fixed asset and depreciation analysis
+- Automated variance detection
+- Source-level transaction traceability
+- Financial reporting and analytical exports
+- Documented validation and release management
+
+### TRACE — Capital Interest Analysis
+
+Developed a financial automation application supporting capital
+interest calculations, accounting adjustments, reconciliation,
+and journal entry preparation.
+
+- Capital interest calculation automation
+- Financial data transformation
+- Journal entry generation and reconciliation
+- Accounting controls and validation
+- Repeatable financial processing workflows
+
+## Personal Development Portfolio
+
+This growing portfolio will showcase independent financial tools,
+Excel automation, analytical applications, and financial modeling
+projects developed using publicly available information.
+
+Professional projects are described for portfolio purposes.
+Application source code, internal documentation, and confidential
+company information are not published.
 
 ## Connect
 
